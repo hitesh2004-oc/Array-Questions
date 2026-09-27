@@ -7,7 +7,7 @@ public class FindMaximum {
 	      Scanner sc = new Scanner(System.in);
 	      System.out.print("Enter Array Size: ");
 	      int n = sc.nextInt();
-	      
+	      // For Insert Element in Array
 	      int arr[] = new int[n];
 	      System.out.println("Enter Elements");
 	      for(int i =0 ; i<n; i++) {
