@@ -22,12 +22,12 @@ public class P1 {
 			}
 			System.out.println();
 		}
-//		for(int i = 0;i<arr.length;i++) {
-//			for(int j = 0;j<arr[i].length;j++) {
-//			if(arr[i][j] == 4) System.out.println(true);
-//			else System.out.println(false);
-//			}
-//		}
+		for(int i = 0;i<arr.length;i++) {
+			for(int j = 0;j<arr[i].length;j++) {
+			if(arr[i][j] == 4) System.out.println(true);
+			else System.out.println(false);
+			}
+		}
 		
 		
 	}
