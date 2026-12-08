@@ -8,7 +8,6 @@ public class TwoSum {
         System.out.print("Enter Array Size: ");
         int n = sc.nextInt();
         int[] arr = new int[n];
-
 		// for User Input
         System.out.println("Enter Elements:");
         for(int i = 0; i < n; i++) {
@@ -17,7 +16,6 @@ public class TwoSum {
         System.out.print("Enter Target Value: ");
         int target = sc.nextInt();
         int count = 0;
-
 		// Main Approach for TwoSum
         for(int i = 0; i < n; i++) {
             for(int j = i + 1; j < n; j++) {  
